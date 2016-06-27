@@ -1,1 +1,1 @@
-The entire documentation can be found at the C UART Interface [Gitbook](https://mhageh.gitbooks.io/c-uart-interface-technical-details/content/interface.html)
+The entire documentation can be found at the C UART Interface [Gitbook](https://mhageh.gitbooks.io/c-uart-interface-technical-details/content/)
